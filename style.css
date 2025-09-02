@@ -1,0 +1,144 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fefefe;
+  font-size: 18px;
+}
+
+header {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: url('banner.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+}
+
+.hero button {
+  background: #ff512f;
+  border: none;
+  padding: 15px 30px;
+  font-size: 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.about, .video, .gallery, .schedule, .register, .audio {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about h2, .video h2, .gallery h2, .schedule h2, .register h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #dd2476;
+}
+
+.video video {
+  border: 5px solid #ff512f;
+  border-radius: 10px;
+}
+
+.gallery .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 2px solid #ff512f;
+  padding: 12px;
+  text-align: center;
+  font-size: 18px;
+}
+
+form {
+  width: 60%;
+  margin: auto;
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 10px;
+  border: 2px solid #dd2476;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form input, form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 16px;
+}
+
+form button {
+  margin-top: 20px;
+  padding: 15px;
+  font-size: 18px;
+  background: #dd2476;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #ff512f;
+}
+
+footer {
+  background: linear-gradient(90deg, #dd2476, #ff512f);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 20px;
+}
